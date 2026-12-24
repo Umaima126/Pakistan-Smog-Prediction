@@ -1,0 +1,41 @@
+city,latitude,longitude,model,model_label,test_days,smog_days,caught,missed,false_alarms,warnings_issued,clean_days,smog_caught_rate,false_alarm_rate,balanced_accuracy,smog_share
+Faisalabad,31.4504,73.135,logistic_regression,Logistic regression (Spark),374,258,252,6,63,315,116,0.9767,0.5431,0.7168,0.6898
+Faisalabad,31.4504,73.135,persistence,Persistence (today = tomorrow),374,258,227,31,31,258,116,0.8798,0.2672,0.8063,0.6898
+Faisalabad,31.4504,73.135,random_forest,Random forest (Spark),374,258,249,9,54,303,116,0.9651,0.4655,0.7498,0.6898
+Faisalabad,31.4504,73.135,stratified_random,Random guess (baseline),374,258,62,196,27,89,116,0.2403,0.2328,0.5038,0.6898
+Islamabad,33.6844,73.0479,logistic_regression,Logistic regression (Spark),374,63,54,9,32,86,311,0.8571,0.1029,0.8771,0.1684
+Islamabad,33.6844,73.0479,persistence,Persistence (today = tomorrow),374,63,48,15,15,63,311,0.7619,0.0482,0.8568,0.1684
+Islamabad,33.6844,73.0479,random_forest,Random forest (Spark),374,63,57,6,25,82,311,0.9048,0.0804,0.9122,0.1684
+Islamabad,33.6844,73.0479,stratified_random,Random guess (baseline),374,63,17,46,68,85,311,0.2698,0.2186,0.5256,0.1684
+Karachi,24.8607,67.0011,logistic_regression,Logistic regression (Spark),374,6,5,1,20,25,368,0.8333,0.0543,0.8895,0.016
+Karachi,24.8607,67.0011,persistence,Persistence (today = tomorrow),374,6,1,5,6,7,368,0.1667,0.0163,0.5752,0.016
+Karachi,24.8607,67.0011,random_forest,Random forest (Spark),374,6,5,1,10,15,368,0.8333,0.0272,0.9031,0.016
+Karachi,24.8607,67.0011,stratified_random,Random guess (baseline),374,6,3,3,95,98,368,0.5,0.2582,0.6209,0.016
+Lahore,31.5497,74.3436,logistic_regression,Logistic regression (Spark),374,226,221,5,53,274,148,0.9779,0.3581,0.8099,0.6043
+Lahore,31.5497,74.3436,persistence,Persistence (today = tomorrow),374,226,196,30,30,226,148,0.8673,0.2027,0.8323,0.6043
+Lahore,31.5497,74.3436,random_forest,Random forest (Spark),374,226,216,10,34,250,148,0.9558,0.2297,0.863,0.6043
+Lahore,31.5497,74.3436,stratified_random,Random guess (baseline),374,226,48,178,36,84,148,0.2124,0.2432,0.4846,0.6043
+Multan,30.1575,71.5249,logistic_regression,Logistic regression (Spark),374,198,184,14,62,246,176,0.9293,0.3523,0.7885,0.5294
+Multan,30.1575,71.5249,persistence,Persistence (today = tomorrow),374,198,158,40,40,198,176,0.798,0.2273,0.7854,0.5294
+Multan,30.1575,71.5249,random_forest,Random forest (Spark),374,198,177,21,44,221,176,0.8939,0.25,0.822,0.5294
+Multan,30.1575,71.5249,stratified_random,Random guess (baseline),374,198,56,142,42,98,176,0.2828,0.2386,0.5221,0.5294
+Peshawar,34.0151,71.5805,logistic_regression,Logistic regression (Spark),374,57,41,16,40,81,317,0.7193,0.1262,0.7966,0.1524
+Peshawar,34.0151,71.5805,persistence,Persistence (today = tomorrow),374,57,29,28,28,57,317,0.5088,0.0883,0.7102,0.1524
+Peshawar,34.0151,71.5805,random_forest,Random forest (Spark),374,57,44,13,49,93,317,0.7719,0.1546,0.8087,0.1524
+Peshawar,34.0151,71.5805,stratified_random,Random guess (baseline),374,57,12,45,67,79,317,0.2105,0.2114,0.4996,0.1524
+Quetta,30.1798,66.975,logistic_regression,Logistic regression (Spark),374,4,0,4,4,4,370,0.0,0.0108,0.4946,0.0107
+Quetta,30.1798,66.975,persistence,Persistence (today = tomorrow),374,4,0,4,4,4,370,0.0,0.0108,0.4946,0.0107
+Quetta,30.1798,66.975,random_forest,Random forest (Spark),374,4,0,4,2,2,370,0.0,0.0054,0.4973,0.0107
+Quetta,30.1798,66.975,stratified_random,Random guess (baseline),374,4,2,2,89,91,370,0.5,0.2405,0.6297,0.0107
+Rahim Yar Khan,28.4202,70.2952,logistic_regression,Logistic regression (Spark),374,90,84,6,51,135,284,0.9333,0.1796,0.8769,0.2406
+Rahim Yar Khan,28.4202,70.2952,persistence,Persistence (today = tomorrow),374,90,67,23,23,90,284,0.7444,0.081,0.8317,0.2406
+Rahim Yar Khan,28.4202,70.2952,random_forest,Random forest (Spark),374,90,81,9,38,119,284,0.9,0.1338,0.8831,0.2406
+Rahim Yar Khan,28.4202,70.2952,stratified_random,Random guess (baseline),374,90,24,66,70,94,284,0.2667,0.2465,0.5101,0.2406
+Rawalpindi,33.5651,73.0169,logistic_regression,Logistic regression (Spark),374,63,54,9,35,89,311,0.8571,0.1125,0.8723,0.1684
+Rawalpindi,33.5651,73.0169,persistence,Persistence (today = tomorrow),374,63,48,15,15,63,311,0.7619,0.0482,0.8568,0.1684
+Rawalpindi,33.5651,73.0169,random_forest,Random forest (Spark),374,63,57,6,30,87,311,0.9048,0.0965,0.9041,0.1684
+Rawalpindi,33.5651,73.0169,stratified_random,Random guess (baseline),374,63,13,50,78,91,311,0.2063,0.2508,0.4778,0.1684
+Sialkot,32.4945,74.5229,logistic_regression,Logistic regression (Spark),374,202,196,6,58,254,172,0.9703,0.3372,0.8165,0.5401
+Sialkot,32.4945,74.5229,persistence,Persistence (today = tomorrow),374,202,169,33,33,202,172,0.8366,0.1919,0.8224,0.5401
+Sialkot,32.4945,74.5229,random_forest,Random forest (Spark),374,202,193,9,48,241,172,0.9554,0.2791,0.8382,0.5401
+Sialkot,32.4945,74.5229,stratified_random,Random guess (baseline),374,202,41,161,43,84,172,0.203,0.25,0.4765,0.5401
